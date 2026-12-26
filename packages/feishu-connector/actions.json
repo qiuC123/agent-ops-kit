@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "actions": [
+    {"name":"list","description":"列出公开动作","tier":"green","actors":["owner","employee","host"],"idempotent":true,"params":{}},
+    {"name":"describe","description":"查看一个动作","tier":"green","actors":["owner","employee","host"],"idempotent":true,"params":{"name":"action"}},
+    {"name":"status","description":"查看订阅与投递健康","tier":"green","actors":["owner","host"],"idempotent":true,"params":{}},
+    {"name":"message.read","description":"读取本次原消息","tier":"green","actors":["owner","employee"],"idempotent":true,"params":{}},
+    {"name":"message.reply","description":"回复原消息，外发需确认","tier":"red","actors":["owner"],"idempotent":true,"params":{"text":"text","key":"id"}},
+    {"name":"file.get","description":"下载原消息已授权附件","tier":"green","actors":["owner","employee"],"idempotent":true,"params":{"ref":"id"}},
+    {"name":"file.reply","description":"回复已核准文件，外发需确认","tier":"red","actors":["owner"],"idempotent":true,"params":{"ref":"id","key":"id"}},
+    {"name":"card.open","description":"在原窗口新建进度卡","tier":"red","actors":["owner"],"idempotent":true,"params":{"round_id":"id","text":"text"}},
+    {"name":"card.update","description":"按当前版本刷新原进度卡","tier":"yellow","actors":["owner"],"idempotent":true,"params":{"round_id":"id","version":"version","state":"state","text":"text"}},
+    {"name":"reaction","description":"给原消息添加可撤回的表情","tier":"yellow","actors":["owner"],"idempotent":true,"params":{"emoji":"id"}},
+    {"name":"session.control","description":"处理原消息中的本人快捷指令","tier":"green","actors":["owner"],"idempotent":true,"params":{}}
+  ]
+}

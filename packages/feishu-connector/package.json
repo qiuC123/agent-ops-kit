@@ -1,0 +1,11 @@
+{
+  "name": "@agent-ops-kit/feishu-connector",
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "feishu-connector": "./cli.mjs"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "agent-ops-kit",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Zero-dependency Node.js 24 core primitives for event-driven AI agents: Feishu event/action connector, cross-process SQLite claim dedup, incremental reimbursement verification & sign-off inheritance, and renewable lease locks.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --disable-warning=ExperimentalWarning --test tests/*.test.mjs"
+  }
+}
